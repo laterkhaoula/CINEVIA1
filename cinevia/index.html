@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinévia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">   
+        <div class="logo-box">
+            <img src="video-editing.png" alt="logo" width="30" height="30">
+            <h1>Cinévia</h1>
+        </div>
+
+        <div class="menu">
+            <a href="#">Accueil</a>
+            <a href="#movies-container">Films</a>
+            <a href="#favoris-container">Favoris</a>
+        </div>
+
+        <!-- hada mrebout m3a JS -->
+        <input type="text" id="search-input" placeholder="Rechercher...">
+    </nav>
+
+    <section class="hero">
+        <div class="hero-text">
+            <div class="title-box">
+                <img src="video.png" alt="vediologo">
+                <h2>Découvrez les meilleurs films</h2>
+            </div>
+            <p>Explorez, recherchez et ajoutez vos films préférés</p>
+
+            <!-- button dynamique -->
+            <button id="explore-btn">Explorer maintenant</button>
+        </div>
+    </section>
+
+    
+    <section class="filters">
+        <button class="filter-btn">Tous</button>
+        <button class="filter-btn">Action</button>
+        <button class="filter-btn">Comédie</button>
+        <button class="filter-btn">Horror</button>
+    </section>
+
+    
+    <section>
+        <h2 style="text-align:center; color:white;">Tous les Films</h2>
+        <div class="movies-container" id="movies-container"></div>
+    </section>
+
+    
+    <section>
+        <h2 style="text-align:center; color:white;">Mes Favoris ❤️</h2>
+        <div class="movies-container" id="favoris-container"></div>
+    </section>
+
+    
+    <div id="modal-container"></div>
+
+    <footer class="footer">
+        <p>&copy;2026 Cinevia - Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
